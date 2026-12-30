@@ -1,0 +1,364 @@
+:root {
+    --primary: #4f46e5;
+    --primary-dark: #4338ca;
+    --text: #1f2937;
+    --border: #d1d5db;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px 40px;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(135deg, #e0e7ff 0%, #f5f3ff 100%);
+    min-height: 100vh;
+}
+
+/* Heading */
+h2 {
+    max-width: 560px;
+    margin: 0 auto 20px;
+    text-align: center;
+    font-size: 34px;
+    color: var(--primary);
+}
+
+/* Form card */
+form {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+}
+
+/* <br> tags are replaced by CSS spacing */
+br {
+    display: none;
+}
+
+/* Labels (above inputs) */
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+form label:first-child {
+    margin-top: 0;
+}
+
+/* Text-like fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="password"],
+input[type="number"],
+input[type="time"],
+textarea,
+select {
+    display: block;
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    color: var(--text);
+    background: #f9fafb;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    background: #fff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
+}
+
+/* Radio and checkbox, with their labels on the same line */
+input[type="radio"],
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0 4px 0 0;
+    vertical-align: middle;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+input[type="radio"]+label,
+input[type="checkbox"]+label {
+    display: inline-block;
+    margin: 0 18px 0 0;
+    font-weight: 500;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    margin-top: 26px;
+    margin-right: 10px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+}
+
+input[type="submit"] {
+    background: var(--primary);
+    color: #fff;
+}
+
+input[type="submit"]:hover {
+    background: var(--primary-dark);
+}
+
+input[type="reset"] {
+    background: #e5e7eb;
+    color: var(--text);
+}
+
+input[type="reset"]:hover {
+    background: #d1d5db;
+}
+
+input[type="submit"]:active,
+input[type="reset"]:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 480px) {
+    form {
+        padding: 22px 18px;
+    }
+}
+
+/* Menu */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 20px auto 36px;
+    padding: 14px 24px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+}
+
+.navbar a {
+    margin-left: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: var(--primary);
+}
+
+.navbar .brand {
+    margin-left: 0;
+    font-size: 20px;
+    color: var(--primary);
+}
+
+/* White box for lists and tables */
+.box {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 28px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, 0.15);
+    overflow-x: auto;
+}
+
+.box h3 {
+    margin-top: 0;
+}
+
+a {
+    color: var(--primary);
+}
+
+.links {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Space above the terms checkbox */
+input[type="checkbox"] {
+    margin-top: 18px;
+}
+
+input[type="checkbox"]+label {
+    margin-top: 18px;
+}
+
+/* Messages */
+.error,
+.success {
+    margin: 16px 0 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.error {
+    color: #b91c1c;
+}
+
+.success {
+    color: #15803d;
+}
+
+.error:empty,
+.success:empty {
+    display: none;
+}
+
+.note {
+    max-width: 560px;
+    margin: 0 auto 20px;
+    padding: 14px 18px;
+    background: #fef9c3;
+    border-radius: 8px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+}
+
+td {
+    overflow-wrap: break-word;
+    min-width: 80px;
+}
+
+/* Small forms and buttons inside a table */
+.small-form {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+}
+
+.button,
+.small-form input[type="submit"] {
+    display: inline-block;
+    margin: 2px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    color: #fff;
+    background: var(--primary);
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: var(--primary-dark);
+}
+
+.small-form input[type="submit"].danger,
+input[type="submit"].danger,
+.danger {
+    background: #b91c1c;
+}
+
+/* Number boxes and event cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    padding: 18px;
+    background: #f9fafb;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+.card b {
+    display: block;
+    font-size: 26px;
+    color: var(--primary);
+}
+
+.card h3 {
+    margin: 0 0 8px;
+}
+
+.card p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.event-cards {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+/* Notices */
+.notice {
+    margin-bottom: 12px;
+}
+
+.notice .text {
+    white-space: pre-line;
+}
+
+.Important {
+    font-weight: 600;
+    color: #b45309;
+}
+
+.Urgent {
+    font-weight: 600;
+    color: #b91c1c;
+}
+
+/* Slots bar of a volunteer task */
+progress {
+    width: 100%;
+    accent-color: var(--primary);
+}
